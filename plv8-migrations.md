@@ -5,7 +5,7 @@ For the transition period we need a docker image (and also an ec2 image) that ha
 ## Problems
 
 - current image works, _but_ the Dockerfile itself doesn't work anymore. latest successfuly build was 6 months ago
-    - `pip install request` doesn't work anymore
+    - `pip install requests` doesn't work anymore
 - I don't understand how the `aws_s3` extension got into our image (see below)
     - the postgres base image doesn't have it
     - FelixD had the idea of using the specific versions of the installed stuff (apt/pip) that were current 6 months ago
